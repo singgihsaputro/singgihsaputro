@@ -79,16 +79,15 @@ do not tell the story — they are dominated by vendored files in old web projec
 
 <!-- ALL:START -->
 
-84 public repositories, grouped and refreshed every day. 46 of them are mini projects a scheduled agent built one a night; the newest, [erp](https://github.com/singgihsaputro/erp), grows by a feature a night.
+83 public repositories, grouped and refreshed every day. 46 of them are mini projects a scheduled agent built one a night; the newest, [erp](https://github.com/singgihsaputro/erp), grows by a feature a night.
 
 <details open>
-<summary><b>Projects</b> · 12</summary>
+<summary><b>Projects</b> · 11</summary>
 
 | Project | What it is | Language | Year |
 |---|---|---|---|
 | [asbun-sdk](https://github.com/singgihsaputro/asbun-sdk) ⭐1 | — | Kotlin | 2026 |
 | [erp](https://github.com/singgihsaputro/erp) | ERP for Indonesian retail and distribution SMEs, one feature a night | TypeScript | 2026 |
-| [smart-worksheet](https://github.com/singgihsaputro/smart-worksheet) | Smart Worksheet by childplay — free, ad-free learning games and talking flash cards for young children, in the browser (Bahasa Indonesia) | JavaScript | 2026 |
 | [kids-activity-books](https://github.com/singgihsaputro/kids-activity-books) | Printable activity books for ages 1-5, one folder per book | Python | 2026 |
 | [quran-reciter](https://github.com/singgihsaputro/quran-reciter) | Ayok Ngaji — a free, ad-free Qur'an reciting game for children: it listens, lights up every word and gives stars. Hijaiyah flash cards and bedtime stories too. | HTML | 2026 |
 | [kotlin-dsa](https://github.com/singgihsaputro/kotlin-dsa) | Data structures and algorithms in Kotlin — ten interview problems with reasoning, complexity analysis and 47 tests | Kotlin | 2026 |
