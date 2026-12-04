@@ -91,7 +91,7 @@ do not tell the story — they are dominated by vendored files in old web projec
 | [kids-activity-books](https://github.com/singgihsaputro/kids-activity-books) | Printable activity books for ages 1-5, one folder per book | Python | 2026 |
 | [quran-reciter](https://github.com/singgihsaputro/quran-reciter) | Ayok Ngaji — a free, ad-free Qur'an reciting game for children: it listens, lights up every word and gives stars. Hijaiyah flash cards and bedtime stories too. | HTML | 2026 |
 | [kotlin-dsa](https://github.com/singgihsaputro/kotlin-dsa) | Data structures and algorithms in Kotlin — ten interview problems with reasoning, complexity analysis and 47 tests | Kotlin | 2026 |
-| [daily-projects](https://github.com/singgihsaputro/daily-projects) | A small app a night, built by a scheduled cloud agent — Android, iOS, backend, web | Kotlin | 2026 |
+| [daily-projects](https://github.com/singgihsaputro/daily-projects) | A small app a night, built by a scheduled cloud agent — Android, iOS, backend, web | Python | 2026 |
 | [singgihsaputro.github.io](https://github.com/singgihsaputro/singgihsaputro.github.io) ⭐1 | Personal CV landing page — Next.js static export + Tailwind, deployed to GitHub Pages | JavaScript | 2026 |
 | [weekly-checklist](https://github.com/singgihsaputro/weekly-checklist) | Weekly checklist app — React + Vite frontend, Express + SQLite backend, single process in production | JavaScript | 2026 |
 | [pokemon-kotlin-multiplatform-mobile](https://github.com/singgihsaputro/pokemon-kotlin-multiplatform-mobile) | Sample repo implmeen Kotlin Multiplatform for Mobile (Android/iOS | Kotlin | 2026 |
